@@ -8,7 +8,7 @@ export function CodeSection() {
               <div className="text-xs text-muted-foreground">TRACK BILLING USAGE</div>
             </div>
             <div className="p-4 font-mono text-sm">
-              <div className="text-primary">credyt.bill</div>
+              <div className="text-primary">Zephyr.bill</div>
               <div className="text-muted-foreground ml-4">{'customer="user_1234",'}</div>
               <div className="text-muted-foreground ml-4">{'product="gpt-4",'}</div>
               <div className="text-muted-foreground ml-4">{"amount=0.002,"}</div>

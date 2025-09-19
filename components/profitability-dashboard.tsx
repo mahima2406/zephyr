@@ -42,11 +42,11 @@ export function ProfitabilityDashboard() {
           <div>
             <h2 className="text-4xl md:text-5xl font-mono font-bold text-white mb-8">PROFITABILITY BUILT IN</h2>
             <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-              Credyt correlates both revenue and cost events against your workloads. See profitability in real time at
+              Zephyr correlates both revenue and cost events against your workloads. See profitability in real time at
               the level of product outcomes, workloads, or customers.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Refine pricing directly inside Credyt. Test new tiers, adjust credits, or shift to outcome-based billing
+              Refine pricing directly inside Zephyr. Test new tiers, adjust credits, or shift to outcome-based billing
               without touching code. Spot where margins are slipping and where they are strongest.
             </p>
           </div>

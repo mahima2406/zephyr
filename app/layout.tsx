@@ -7,10 +7,10 @@ import { Suspense } from "react"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "Credyt - Real-time Billing Built for AI",
+  title: "Real-time billing built for AI | Zephyr",
   description:
-    "A wallet-native monetization engine built for AI. Price by any currency unit, charge for usage in real-time and ship an AI-first billing experience.",
-  generator: "credyt.ai",
+    "Zephyr is a wallet-native monetization engine built for AI. Price in any currency unit, charge for usage in real time and ship an optimal customer billing experience with minimal effort.",
+  generator: "Zephyr.ai",
 }
 
 export default function RootLayout({

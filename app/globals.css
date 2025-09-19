@@ -4,7 +4,7 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Updated theme to match credyt.ai dark terminal aesthetic */
+  /* Updated theme to match Zephyr.ai dark terminal aesthetic */
   --background: oklch(0.08 0.02 240); /* Very dark navy */
   --foreground: oklch(0.95 0.01 120); /* Light green-tinted white */
   --card: oklch(0.12 0.02 240); /* Slightly lighter dark navy */

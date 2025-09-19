@@ -7,7 +7,6 @@ import { Bot, CreditCard, Zap } from "lucide-react"
 export function AnimatedWalletPreview() {
   const [balance, setBalance] = useState(16.9)
   const [isGenerating, setIsGenerating] = useState(false)
-  const [rechargeAmount, setRechargeAmount] = useState(10)
   const [chargeAmount, setChargeAmount] = useState(0)
   const [showCharge, setShowCharge] = useState(false)
   const [isRecharging, setIsRecharging] = useState(false)
@@ -34,8 +33,7 @@ export function AnimatedWalletPreview() {
           if (newBalance <= 10 && prev > 10) {
             setIsRecharging(true)
             setTimeout(() => {
-              setBalance((current) => current + rechargeAmount)
-              setRechargeAmount((prev) => prev + 5)
+              setBalance((current) => current + 10)
               setIsRecharging(false)
             }, 2000)
           }
@@ -45,7 +43,7 @@ export function AnimatedWalletPreview() {
     }, 4000)
 
     return () => clearInterval(interval)
-  }, [rechargeAmount])
+  }, [])
 
   return (
     <div className="relative">
@@ -104,7 +102,7 @@ export function AnimatedWalletPreview() {
                 showCharge ? "animate-pulse scale-110" : ""
               }`}
             >
-              {showCharge ? `-$${chargeAmount.toFixed(2)}` : `$${(100 - balance).toFixed(2)}`}
+              {/* {showCharge ? `-$${chargeAmount.toFixed(2)}` : `$${(100 - balance).toFixed(2)}`} */}
             </div>
             <h3 className="font-mono text-sm text-muted-foreground mb-2">CREDIT ACCOUNT</h3>
             <div
@@ -139,7 +137,7 @@ export function AnimatedWalletPreview() {
               <CreditCard className={`w-6 h-6 text-primary ${isRecharging ? "animate-spin" : ""}`} />
             </div>
             <h3 className="font-mono text-sm text-primary mb-1">AUTO RECHARGE: ENABLED</h3>
-            <p className="font-mono text-xs text-muted-foreground">Below $10 → +${rechargeAmount}</p>
+            <p className="font-mono text-xs text-muted-foreground">Below $10 → +$10</p>
 
             {(balance <= 10 || isRecharging) && (
               <div className="absolute inset-0 bg-primary/10 animate-pulse rounded-lg" />
@@ -147,7 +145,7 @@ export function AnimatedWalletPreview() {
 
             {isRecharging && (
               <div className="absolute top-4 right-4 bg-primary text-primary-foreground px-2 py-1 rounded text-xs font-mono animate-bounce">
-                +${rechargeAmount}
+                +$10
               </div>
             )}
           </div>

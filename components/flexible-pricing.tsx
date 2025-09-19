@@ -23,7 +23,7 @@ export function FlexiblePricing() {
             <div className="bg-card/20 backdrop-blur-sm border border-border/50 rounded-lg p-6 font-mono text-sm">
               <div className="text-primary mb-2">// Track billable usage</div>
               <div className="space-y-1 text-muted-foreground">
-                <div>credyt.bill(</div>
+                <div>Zephyr.bill(</div>
                 <div className="pl-4">event_type="chat_completed",</div>
                 <div className="pl-4">customer="cust_1234d",</div>
                 <div className="pl-4">data={`{`}</div>
@@ -88,7 +88,7 @@ export function FlexiblePricing() {
               strategies without hardcoding pricing logic.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Just send usage events and Credyt handles the rest.
+              Just send usage events and Zephyr handles the rest.
             </p>
           </div>
         </div>
